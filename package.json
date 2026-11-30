@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Live-Code-Org/TeamCode-mvp.git"
+    "url": "git+https://github.com/weva-team/weva-core.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/Live-Code-Org/TeamCode-mvp/issues"
+    "url": "https://github.com/weva-team/weva-core/issues"
   },
-  "homepage": "https://github.com/Live-Code-Org/TeamCode-mvp#readme",
+  "homepage": "https://github.com/weva-team/weva-core#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
