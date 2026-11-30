@@ -6,7 +6,7 @@ This directory contains the Express request handlers that validate input, enforc
 
 ## Role in Open Core Architecture
 
-In the Live Code **Open Core** model, `controllers/` is part of the public API layer. It handles transparent CRUD operations and domain-level validation rules that govern how users and teams interact through the REST API.
+In the weva **Open Core** model, `controllers/` is part of the public API layer. It handles transparent CRUD operations and domain-level validation rules that govern how users and teams interact through the REST API.
 
 - **Public layer (`controllers/`):** Input validation, whitelisted field updates, team capacity and role-policy enforcement, and state synchronization between `User` and `Team` documents.
 - **Protected layer (internal services):** Reputation score calculations, escrow vesting jobs, anti-gaming checks, and GitHub webhook event processing are handled outside this directory in private services.

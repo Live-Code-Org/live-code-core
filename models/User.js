@@ -103,7 +103,7 @@ const userSchema = new mongoose.Schema({
     type: Date,
   },
 
-  // ---- Live Code Certificate ----
+  // ---- weva Certificate ----
 
   planTier: {
     type: String,
