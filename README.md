@@ -1,12 +1,12 @@
-# Live Code | Core API
+# weva | Core API
 
 **Current Version:** `v0.2.0-alpha (MVP)`
 
-Welcome to the **Live Code Core API** repository. This is the public Node.js, Express, and MongoDB backend powering the Live Code platform, which connects developers into small, balanced teams to build open-source software products and establish verifiable proof of work.
+Welcome to the **weva Core API** repository (`weva-core-mvp`). This is the public Node.js, Express, and MongoDB backend powering the weva platform, which connects developers into small, balanced teams to build open-source software products and establish verifiable proof of work.
 
 ## Architecture and Open Core Model
 
-Live Code follows an **Open Core** architecture. This repository contains the transparent, open-source backend layer that contributors and integrators can inspect, run locally, and extend:
+weva follows an **Open Core** architecture. This repository contains the transparent, open-source backend layer that contributors and integrators can inspect, run locally, and extend:
 
 - [`config/`](config/README.md) — Environment loading and MongoDB connection bootstrap.
 - [`models/`](models/README.md) — Mongoose schemas (`User`, `Team`, `ScoreEvent`) defining the platform data contract.
@@ -62,7 +62,7 @@ See [`routes/README.md`](routes/README.md) for the full endpoint list.
 
    ```env
    PORT=5000
-   MONGO_URI=mongodb://127.0.0.1:27017/livecode
+   MONGO_URI=mongodb://127.0.0.1:27017/weva
    ```
 
    Never commit `.env` to version control.
@@ -83,4 +83,4 @@ See [`routes/README.md`](routes/README.md) for the full endpoint list.
 
 ---
 
-#### _bulded with ❤️ by Live Code community_ 
+#### _built with ❤️ by weva community_

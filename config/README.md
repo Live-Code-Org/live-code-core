@@ -6,7 +6,7 @@ This directory isolates infrastructure setup, environment loading, and external 
 
 ## Role in Open Core Architecture
 
-In the Live Code **Open Core** model, `config/` is part of the public backend foundation. Its responsibility is to bootstrap the server cleanly and establish reliable connections to infrastructure dependencies such as MongoDB.
+In the weva **Open Core** model, `config/` is part of the public backend foundation. Its responsibility is to bootstrap the server cleanly and establish reliable connections to infrastructure dependencies such as MongoDB.
 
 - **Public layer (`config/`):** Connection helpers, fail-fast startup behavior, and safe configuration patterns.
 - **Protected layer (outside version control / internal services):** Production credentials, OAuth client secrets, webhook signing secrets, and internal service keys are never committed here; local values live in `.env` (gitignored) and production values are injected via environment configuration.
@@ -21,7 +21,7 @@ Create a `.env` file in the project root (see `.env.example`) with the following
 
 ```env
 PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/livecode
+MONGO_URI=mongodb://127.0.0.1:27017/weva
 ```
 
 ## Development Roadmap and Progress

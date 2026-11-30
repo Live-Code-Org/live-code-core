@@ -2,11 +2,11 @@
 
 **Current Version:** `v0.2.0-alpha (MVP)`
 
-This directory defines the Mongoose schemas that serve as the data contract for the Live Code backend.
+This directory defines the Mongoose schemas that serve as the data contract for the weva backend.
 
 ## Role in Open Core Architecture
 
-In the Live Code **Open Core** model, `models/` is completely public and documented so contributors and integrators can inspect the exact data structures, validation rules, and compound indexes used by the platform.
+In the weva **Open Core** model, `models/` is completely public and documented so contributors and integrators can inspect the exact data structures, validation rules, and compound indexes used by the platform.
 
 - **Public layer (`models/`):** Schema definitions, field constraints, enum values, relationships, and query indexes.
 - **Protected layer (internal services):** Algorithms that compute `reputationScore`, update 4-axis ratings, evaluate team health/synergy, and process 14-day `ScoreEvent` escrow vesting live in separate internal services.
