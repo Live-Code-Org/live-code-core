@@ -46,8 +46,8 @@ See [`routes/README.md`](routes/README.md) for the full endpoint list.
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/Live-Code-Org/TeamCode-mvp.git
-   cd TeamCode-mvp
+   git clone https://github.com/weva-team/weva-core.git
+   cd weva-core
    ```
 
 2. **Install dependencies:**
